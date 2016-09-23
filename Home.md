@@ -6,8 +6,10 @@ Completed pages:
 - Channels
 - Format contexts
 - Format types
+
 Partially completed:
 - Tags
+
 Need to start:
 - Home
 - Animations
