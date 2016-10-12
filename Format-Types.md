@@ -1,4 +1,5 @@
 ### Format Types
+Format types are the backbone of the plugin; they determine how and when a message is sent. There are many format types that come with this plugin.
 
 ##### Static
 This type just sends a single json text to whomever target.
@@ -19,5 +20,6 @@ This type fires an internal format when a command is sent.
 This type, when the format is sent, sends commands (as either the recipient or the console).
 [scr]
 ##### Animated
-This type, when fired, displays a list of frames in order for conbfigurable amounts of time.
+This type, when fired, displays a list of frames in order for configurable amounts of time.
 [scr]
+{TODO} the other ones
