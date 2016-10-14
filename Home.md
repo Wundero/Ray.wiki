@@ -3,11 +3,13 @@ Welcome to the ProjectRay wiki!
 TODO this
 
 Completed pages:
+
+Need screenshots:
 - Channels
 - Format contexts
-- Format types
 
 Partially completed:
+- Format types
 - Format locations
 - Tags
 
