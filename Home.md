@@ -8,6 +8,7 @@ Completed pages:
 - Format types
 
 Partially completed:
+- Format locations
 - Tags
 
 Need to start:
