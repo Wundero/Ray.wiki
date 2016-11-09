@@ -51,6 +51,7 @@ An error report should look like this:
 
 On step X, this stack trace occurred:
 [haste or paste for stacktrace found in console]
+
 On step Y, these stack traces occurred:
 [haste or paste for each stack trace]
 
