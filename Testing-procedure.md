@@ -1,4 +1,4 @@
-1. ## Testing procedure
+## Testing procedure
 This is the method through which the plugin should be tested.
 
 #### Prerequisites
