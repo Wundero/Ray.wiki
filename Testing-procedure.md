@@ -16,27 +16,9 @@ Gather two players and begin the following for both players. One should be OP an
 1. Follow the instructions and create a format for each of the format locations. Each should be an event format triggered by "afk". (Using afk allows commands to control it easily.)
 1. Restart the server and rejoin.
 1. Type /afk to verify the formats.
-1. As the operator, type /ch setup advanced.
-1. As the non-operator, type /ch join global.
-1. As the operator, type /ch join mod.
-1. Type "hello" into chat as both players.
-1. As the operator, type /ch join local.
-1. Ensure proximity to each other within 250 radial blocks.
-1. Type "hello" into chat as both players.
-1. As the operator, type /ray channel.
-1. Follow the instructions to create any channel.
-1. Type /ch and verify that the number of channels is correct.
-1. Type /ch help and test every command.
-1. Type /ch who for each channel and verify number of players.
 1. As the operator, type /ray announce.
 1. Follow the instructions and setup an announcement.
 1. Note when announcements appear.
-1. As the operator, type /ray lock.
-1. Type any message into chat.
-1. As the operator, type /ray lock and then /ray filter.
-1. Type a message with profanities, correctly spelled, into chat.
-1. As the operator, type /ray filter.
-1. Type the same message into chat.
 1. Test commands... TODO this
 1. Note any errors or incorrect functionality and compile an error report. Submit as an issue.
 #### Advanced Ray tests
